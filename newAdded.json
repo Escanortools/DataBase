@@ -1,5 +1,10 @@
 [
   {
+    "name": "Escanor",
+    "background": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7cBRng4NkDaV-6H91fLjhKxht71-JXPY3NxOThX-sQurzeRvHcrPknac&s=10",
+    "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/b7f9203a-mvjpjt97-1-pmrzh-bane-escanor.zip"
+  },
+  {
     "name": "Feast of Eternity",
     "background": "https://github.com/missnapokita/bisaya/raw/refs/heads/main/sauce/img/oct26/HOjSZTwaMAA5-lO.jpg",
     "script": "https://github.com/zetsuya05/nov29/raw/main/kagura_def_legend.zip"
