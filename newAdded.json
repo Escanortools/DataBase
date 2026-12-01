@@ -2,9 +2,44 @@
   {
     "name": "Feast of Eternity",
     "background": "https://github.com/missnapokita/bisaya/raw/refs/heads/main/sauce/img/oct26/HOjSZTwaMAA5-lO.jpg",
-    "script": "https://github.com/zetsuya05/Oct30-2026/raw/main/Kagura_def_legend.zip"
+    "script": "https://github.com/zetsuya05/nov29/raw/main/kagura_def_legend.zip"
    },
    {
+    "name": "Galactic Starhawk",
+    "background": "https://github.com/lazarusph/Img/raw/refs/heads/main/FB_IMG_1796053478791.jpg",
+    "script": "https://github.com/zetsuya05/nov29/raw/main/fanny_def_legend.zip"
+  },
+  {
+    "name": "Angelic Agent",
+    "background": "https://github.com/lazarusph/Img/raw/refs/heads/main/FB_IMG_1796053532447.jpg",
+    "script": "https://github.com/zetsuya05/nov29/raw/main/Leslie_def_legend.zip"
+  },
+  {
+    "name": "Obsidian Blade",
+    "background": "https://github.com/lazarusph/Img/raw/refs/heads/main/FB_IMG_1796053576719.jpg",
+    "script": "https://github.com/zetsuya05/nov29/raw/main/alucard_def_legend.zip"
+  },
+  {
+    "name": "Revenant of Roses",
+    "background": "https://github.com/lazarusph/Img/raw/refs/heads/main/FB_IMG_1796053558160.jpg",
+    "script": "https://github.com/zetsuya05/nov29/raw/main/alpha_def_legend.zip"
+  },
+  {
+    "name": "Codename Storm",
+    "background": "https://github.com/lazarusph/Img/raw/refs/heads/main/images%20(10).jpeg",
+    "script": "https://github.com/zetsuya05/nov29/raw/main/saber_def_legend.zip"
+  },
+  {
+    "name": "Naruto",
+    "background": "https://github.com/lazarusph/Img/raw/refs/heads/main/images%20(11).jpeg",
+    "script": "https://github.com/zetsuya05/nov29/raw/main/lukas_def_naruto.zip"
+  },
+  {
+    "name": "Cosmic Finality",
+    "background": "https://github.com/lazarusph/Img/raw/refs/heads/main/mlbb_granger_cosmic_finality_prime_hd_wallpaper_by_rakibhasansuhan_dldd3vf-pre.png",
+    "script": "https://github.com/zetsuya05/nov29/raw/main/granger_def_prime.zip"
+  },
+  {
     "name": "Mr Crabs",
     "background": "https://github.com/missnapokita/bisaya/raw/refs/heads/main/sauce/img/oct26/HS5bnH_W0AAlxfa.jpg",
     "script": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/f56b7eea-mvjpk86z-1-zyu60-bane-nor-to-krabs.zip"
@@ -37,7 +72,7 @@
   {
     "name": "Imperatrix Arashi",
     "background": "https://raw.githubusercontent.com/missnapokita/anime_aug26/main/img/selena-obsidia-aspirants-skin-splash-art-v0-cbjo33hz24jh1.jpg",
-    "script": "https://raw.githubusercontent.com/missnapokita/bisaya/main/sauce/file/2026/sep/obsidia%20aspi.zip"
+    "script": "https://github.com/zetsuya05/nov29/raw/main/obsidia_def_aspirant.zip"
   },
   {
     "name": "Silvebolt Raiko",
